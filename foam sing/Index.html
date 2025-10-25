@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+    <center>
+    <form>
+        <table>
+            <tr  id="Heading">
+            <td width="300px"> <h2>Sign Up</h2> </td>
+            <td>  <p>Create your account — quick & simple</p></td>
+     
+
+            </tr>
+            <tr>
+                <td Width="300px"> <label for="First Name"> First Name</label></td>
+                <td Width="300px"><label for="last Name"> Last Name</label></td>
+            </tr>
+            <tr>
+                <td Width="300px"><input type="text" id="fname" name="fname" placeholder="FIRST NAME" ></td>
+                <td Width="300px" ><input type="text" id="lname" name="lname" placeholder="LAST NAME" ></td>
+            </tr>
+            <br>
+             <tr>
+                <td Width="300px"> <label for="Email Addres"> Emailt Address</label></td>
+            </tr>
+            <tr>
+                <td Width="300px" colspan="4"><input type="email" id="" name="email address" placeholder="" size="63px"></td>
+                
+            </tr>
+            <tr>
+               <td Width="300px"> <label for="Phone"> Phone</label></td>
+                <td Width="300px"><label for="Date of Birth"> Date of Birth</label></td>
+            </tr>
+            <tr>
+                <td Width="300px"><input type="text" id="Phone Number" name="Phone Number" placeholder="+92 3109924576" ></td>
+                <td Width="300px"><input type="date" id="Date of Birth" name="Date of Birth" placeholder="DD/MMM/YYYY" ></td>
+            </tr>
+            <tr>
+            
+            <td  Width="300px" > <label>Gender:</label><br>
+                <input type="radio" id="Male" name="Gender" value="Male" checked>
+                <input type="radio" id="Female" name="Gender" value="Female">
+                <input type="radio" id="other" name="Gender" value="other">
+            </td>
+            </tr>
+            <tr>
+                <td Width="300px"> <label for="Password"> Create Password</label></td>
+            </tr>
+            <tr>
+                <td Width="300px"><input type="password" id="Password" name="Password" placeholder="Atleast 8 Characters" ></td>
+            </tr>
+            <tr>
+                <td Width="300px"> <label for="Short bio"> Short bio</label></td>
+            </tr>
+             <td Width="300px" colspan="4"><textarea name="Bio" id="Bio" rows="4" cols="63" placeholder="Tell us little about ypurself" > </textarea></td>
+        </tr>
+        
+       <tr>
+        <td><label for="dept">Department</label></td>
+        <td><label for="exp">Experience level</label></td>
+      </tr>
+      <tr>
+        <td>
+          <select id="dept" name="dept">
+            <option>Development</option>
+            <option>Design</option>
+            <option>Marketing</option>
+            <option>HR</option>
+          </select>
+        </td>
+        <td>
+          <select id="exp" name="exp">
+            <option>Beginner</option>
+            <option selected>Intermediate</option>
+            <option>Expert</option>
+          </select>
+        </td>
+        </tr>
+       
+      <tr>
+        <td>  <input type="checkbox" id="newsletter" name="newsletter" checked><label for="newsletter">Subscribe to newsletter</label>
+           <br></td>
+        <td>  <input type="checkbox" id="terms" name="terms">  <label for="terms">I accept the <a href="#">terms & conditions</a></label>
+        </td>
+      </tr>
+      <tr>
+        <td colspan="2" align="center">
+          <input type="submit" value="Create Account">
+          <input type="reset" value="Reset">
+          <input type="button" value="Help">
+        </td>
+      </tr>
+      <tr>
+        <td></td>
+      </tr>
+        </table>
+    </form>
+
+     <p>Already have an account? <a href="#">Sign in</a></p>
+</center>
+</body>
+</html>
